@@ -1,0 +1,99 @@
+{
+  "name": "10x-engineer",
+  "version": "1.0.0",
+  "description": "Apply modern 10x engineer principles - team multiplication, simplicity, automation, and clear communication",
+  "author": "vs4vijay@gmail.com",
+  "license": "MIT",
+  "keywords": [
+    "10x",
+    "engineer",
+    "productivity",
+    "best-practices",
+    "team-multiplier",
+    "simplicity",
+    "automation",
+    "code-review",
+    "software-engineering"
+  ],
+  "categories": [
+    "Development",
+    "DevOps & Infrastructure",
+    "Communication"
+  ],
+  "tags": [
+    "productivity",
+    "best-practices",
+    "code-quality",
+    "team-collaboration",
+    "automation",
+    "ai-assisted"
+  ],
+  "activationPatterns": [
+    "implement feature",
+    "refactor",
+    "code review",
+    "optimize",
+    "architecture",
+    "best practices",
+    "team workflow"
+  ],
+  "principles": [
+    "Team multiplication over individual heroics",
+    "Ruthless simplicity - avoid over-engineering",
+    "Clear communication and documentation",
+    "Smart automation that helps everyone",
+    "Trust types, validate at boundaries only",
+    "Ship fast with confidence"
+  ],
+  "capabilities": [
+    "Guides implementation with 10x principles",
+    "Prevents over-engineering and premature optimization",
+    "Encourages simple, maintainable solutions",
+    "Promotes effective code reviews",
+    "Helps automate repetitive tasks",
+    "Focuses on team-wide impact"
+  ],
+  "files": {
+    "main": "SKILL.md",
+    "docs": "README.md",
+    "quickRef": "QUICK_REFERENCE.md",
+    "templates": [
+      "templates/decision-log.md",
+      "templates/pr-template.md",
+      "templates/code-review-checklist.md"
+    ],
+    "examples": [
+      "examples/patterns.md",
+      "examples/automation-example.sh"
+    ]
+  },
+  "resources": [],
+  "aiAssisted": {
+    "optimizedFor": "claude-sonnet-4.5",
+    "focusAreas": [
+      "Ask better questions before implementing",
+      "Validate approaches faster",
+      "Generate boilerplate efficiently",
+      "Focus on architecture while AI handles details",
+      "Ship with confidence using AI for testing"
+    ]
+  },
+  "antiPatterns": [
+    "Adding error handling for impossible scenarios",
+    "Creating abstractions for single use cases",
+    "Building features 'just in case'",
+    "Keeping unused code",
+    "Optimizing before measuring",
+    "Perfectionism over shipping",
+    "Blocking PRs on style preferences"
+  ],
+  "compatibility": {
+    "claudeCode": ">=1.0.0",
+    "languages": ["*"],
+    "frameworks": ["*"]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vs4vijay/skills"
+  }
+}
