@@ -2,7 +2,11 @@
   "permissions": {
     "allow": [
       "WebSearch",
-      "Bash(rtk ls:*)"
+      "Bash(rtk ls:*)",
+      "Bash(find:*)",
+      "Bash(rtk tree:*)",
+      "Bash(rtk wc:*)",
+      "Bash(rtk read:*)"
     ]
   }
 }
