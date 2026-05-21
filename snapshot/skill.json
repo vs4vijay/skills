@@ -1,0 +1,90 @@
+{
+  "name": "snapshot",
+  "version": "1.0.0",
+  "displayName": "Snapshot",
+  "description": "Generate comprehensive test scenarios and cases from requirements. Acts as a QA engineer and test architect to ensure thorough test coverage across all test categories.",
+  "author": "Claude Code Skills",
+  "keywords": [
+    "snapshot",
+    "testing",
+    "test-cases",
+    "test-scenarios",
+    "qa",
+    "quality-assurance",
+    "test-plan",
+    "test-strategy",
+    "test-design",
+    "test-coverage",
+    "bdd",
+    "given-when-then"
+  ],
+  "categories": [
+    "Testing",
+    "Quality Assurance",
+    "Best Practices",
+    "Development"
+  ],
+  "activationPatterns": [
+    "snapshot",
+    "test cases",
+    "test scenarios",
+    "test plan",
+    "what to test",
+    "what should i test",
+    "test strategy",
+    "qa",
+    "quality assurance",
+    "testing",
+    "test coverage",
+    "create tests",
+    "generate tests",
+    "test this feature",
+    "how to test",
+    "test design",
+    "test architect"
+  ],
+  "tags": [
+    "test-engineering",
+    "qa-automation",
+    "test-planning",
+    "behavior-driven-development",
+    "test-design-patterns",
+    "quality-engineering"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/skills"
+  },
+  "compatibility": {
+    "claudeCode": ">=1.0.0"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "templates/",
+    "examples/"
+  ],
+  "resources": [
+    {
+      "name": "Test Plan Template",
+      "path": "templates/test-plan.md",
+      "description": "Overall test strategy template for features"
+    },
+    {
+      "name": "Test Cases Template",
+      "path": "templates/test-cases.md",
+      "description": "Individual test case format with Given/When/Then"
+    },
+    {
+      "name": "Test Data Template",
+      "path": "templates/test-data.md",
+      "description": "Guide for generating realistic test data"
+    },
+    {
+      "name": "E2E Scenarios Template",
+      "path": "templates/e2e-scenarios.md",
+      "description": "End-to-end user journey test scenarios"
+    }
+  ]
+}
