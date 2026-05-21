@@ -1,0 +1,104 @@
+{
+  "name": "pathfinder",
+  "version": "1.0.0",
+  "displayName": "Pathfinder",
+  "description": "Navigate and understand unfamiliar codebases through systematic exploration. Acts as a technical guide who maps complex systems and accelerates onboarding.",
+  "author": "Claude Code Skills",
+  "keywords": [
+    "pathfinder",
+    "exploration",
+    "codebase",
+    "onboarding",
+    "architecture",
+    "documentation",
+    "code-navigation",
+    "system-understanding",
+    "technical-guide",
+    "code-archaeology",
+    "reverse-engineering"
+  ],
+  "categories": [
+    "Development",
+    "Documentation",
+    "Architecture",
+    "Learning",
+    "Onboarding"
+  ],
+  "activationPatterns": [
+    "pathfinder",
+    "explore codebase",
+    "explore code",
+    "understand codebase",
+    "understand code",
+    "how does this work",
+    "explain architecture",
+    "explain codebase",
+    "codebase map",
+    "code map",
+    "onboarding",
+    "onboard",
+    "architecture overview",
+    "system overview",
+    "understand system",
+    "navigate code",
+    "learn codebase",
+    "unfamiliar code",
+    "inherited code",
+    "legacy code",
+    "how does it work",
+    "show me around",
+    "tour of code",
+    "explain how this works",
+    "understand how",
+    "map codebase",
+    "trace flow",
+    "trace request",
+    "data flow",
+    "request flow"
+  ],
+  "tags": [
+    "code-exploration",
+    "architecture-documentation",
+    "onboarding-guide",
+    "system-mapping",
+    "code-navigation",
+    "reverse-engineering",
+    "technical-archaeology"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/skills"
+  },
+  "compatibility": {
+    "claudeCode": ">=1.0.0"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "templates/",
+    "examples/"
+  ],
+  "resources": [
+    {
+      "name": "Codebase Map Template",
+      "path": "templates/codebase-map.md",
+      "description": "High-level system overview and navigation guide"
+    },
+    {
+      "name": "Architecture Overview Template",
+      "path": "templates/architecture-overview.md",
+      "description": "Detailed architectural documentation and patterns"
+    },
+    {
+      "name": "Data Flow Diagram Template",
+      "path": "templates/data-flow-diagram.md",
+      "description": "Request/response flow tracing and visualization"
+    },
+    {
+      "name": "Onboarding Guide Template",
+      "path": "templates/onboarding-guide.md",
+      "description": "New developer quickstart and setup guide"
+    }
+  ]
+}
