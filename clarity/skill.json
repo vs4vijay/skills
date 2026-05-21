@@ -1,0 +1,79 @@
+{
+  "name": "clarity",
+  "version": "1.0.0",
+  "displayName": "Clarity",
+  "description": "Bring clarity to feature requirements through strategic questioning. Acts as a principal engineer to uncover edge cases and align on decisions before implementation.",
+  "author": "Claude Code Skills",
+  "keywords": [
+    "clarity",
+    "requirements",
+    "planning",
+    "architecture",
+    "questions",
+    "discovery",
+    "principal-engineer",
+    "technical-leadership",
+    "feature-planning",
+    "requirements-gathering",
+    "system-design"
+  ],
+  "categories": [
+    "Development",
+    "Planning",
+    "Architecture",
+    "Best Practices"
+  ],
+  "activationPatterns": [
+    "add feature",
+    "implement",
+    "build",
+    "create feature",
+    "new feature",
+    "clarity",
+    "clarify",
+    "requirements",
+    "ask questions",
+    "help me understand",
+    "before we build",
+    "think it through",
+    "principal engineer"
+  ],
+  "tags": [
+    "requirements-engineering",
+    "feature-discovery",
+    "technical-planning",
+    "architecture-design",
+    "strategic-thinking"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/skills"
+  },
+  "compatibility": {
+    "claudeCode": ">=1.0.0"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "templates/",
+    "examples/"
+  ],
+  "resources": [
+    {
+      "name": "Feature Requirements Template",
+      "path": "templates/feature-requirements.md",
+      "description": "Structured questionnaire for feature discovery"
+    },
+    {
+      "name": "Technical Design Questions",
+      "path": "templates/technical-questions.md",
+      "description": "Deep technical considerations checklist"
+    },
+    {
+      "name": "MVP Definition Template",
+      "path": "templates/mvp-definition.md",
+      "description": "Helps narrow scope to shippable minimum"
+    }
+  ]
+}
