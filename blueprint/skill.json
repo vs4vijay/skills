@@ -1,0 +1,90 @@
+{
+  "name": "blueprint",
+  "version": "1.0.0",
+  "displayName": "Blueprint",
+  "description": "Create comprehensive technical design documents for features. Transforms requirements into structured designs covering architecture, APIs, database schema, security, performance, deployment, and testing.",
+  "author": "Claude Code Skills",
+  "keywords": [
+    "blueprint",
+    "design",
+    "architecture",
+    "technical-design",
+    "design-doc",
+    "system-design",
+    "api-design",
+    "database-design",
+    "architecture-doc",
+    "technical-specification",
+    "engineering-design"
+  ],
+  "categories": [
+    "Development",
+    "Architecture",
+    "Planning",
+    "Documentation",
+    "Best Practices"
+  ],
+  "activationPatterns": [
+    "blueprint",
+    "design doc",
+    "technical design",
+    "architecture doc",
+    "design this",
+    "create design",
+    "plan the architecture",
+    "system design",
+    "technical spec",
+    "create blueprint",
+    "design document",
+    "architecture design",
+    "technical architecture",
+    "API design",
+    "database design",
+    "design the system"
+  ],
+  "tags": [
+    "technical-design",
+    "system-architecture",
+    "api-design",
+    "database-schema",
+    "deployment-strategy",
+    "technical-documentation",
+    "engineering-design"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/skills"
+  },
+  "compatibility": {
+    "claudeCode": ">=1.0.0"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "templates/",
+    "examples/"
+  ],
+  "resources": [
+    {
+      "name": "Technical Design Doc Template",
+      "path": "templates/technical-design-doc.md",
+      "description": "Comprehensive design doc structure for complex features"
+    },
+    {
+      "name": "API Contract Template",
+      "path": "templates/api-contract.md",
+      "description": "API-first design template"
+    },
+    {
+      "name": "Database Schema Template",
+      "path": "templates/database-schema.md",
+      "description": "Data modeling and schema design template"
+    },
+    {
+      "name": "Rollout Strategy Template",
+      "path": "templates/rollout-strategy.md",
+      "description": "Deployment and rollout planning template"
+    }
+  ]
+}
